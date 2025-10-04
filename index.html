@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة الذهب العالمية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💰 حاسبة سعر الذهب العالمية 💰</h1>
+
+    <div class="input-group">
+      <label for="country">اختر الدولة:</label>
+      <select id="country">
+        <option value="EGP">مصر (جنيه)</option>
+        <option value="SAR">السعودية (ريال)</option>
+        <option value="AED">الإمارات (درهم)</option>
+        <option value="USD">الولايات المتحدة (دولار)</option>
+      </select>
+    </div>
+
+    <div class="buttons">
+      <button id="calculate">💎 حساب السعر</button>
+      <button id="recalculate">🔁 إعادة الحساب</button>
+      <button id="home">🏠 الصفحة الرئيسية</button>
+    </div>
+
+    <div class="results">
+      <p id="ouncePrice">سعر الأونصة: ...</p>
+      <p id="gramPrice">سعر الجرام عيار 24: ...</p>
+      <p id="gold21">عيار 21: ...</p>
+      <p id="gold18">عيار 18: ...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
